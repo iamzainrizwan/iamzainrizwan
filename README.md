@@ -104,7 +104,7 @@ asthma/                   more java (+ javafx). visualising pollution statistics
 
 <pre>
 $ uptime
-20 years, 0 months, 14 days
+20 years, 0 months, 15 days
 $ tail -f status.log
 leetcoding my brain off
 </pre>
