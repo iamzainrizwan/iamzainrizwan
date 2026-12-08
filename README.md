@@ -1,7 +1,8 @@
 # zain rizwan
 
 **cs @ kcl (y2) · kcl cybersoc treasurer** · [**modul0.dev ↗**](https://modul0.dev)<br>
-<sub>portfolio + blog. there's a terminal hiding in it - press <code>`</code></sub>
+<sub>portfolio + blog. there's a terminal hiding in it - press <code>`</code></sub><br>
+<sub><code>aHR0cHM6Ly9tb2R1bDAuZGV2L2ZsNGdfY2wwdWRmcjBuN18wZmYzci8=</code> oops, dropped a secret....</sub>
 
 ### ~/projects
 
