@@ -155,7 +155,7 @@ def tiles(rows, size, h, mh):
     dl = [wrap(r['text'], 16, 424 - X[i % 2] - 26, w=400) for i, r in enumerate(rows)]
     ml = [wrap(r.get('phone', r['text']), 14, 180 - MX[i % 2] - 12, w=400) for i, r in enumerate(rows)]
     first = lambda r: (48 if 'status' in r else 27) + size * .78 + 31
-    h = max([h] + [round(first(r) + (len(l) - 1) * 22 + (43 if 'stack' in r else 19)) for r, l in zip(rows, dl)])
+    h = max([h] + [round(first(r) + (len(l) - 1) * 22 + (62 if 'stack' in r else 19)) for r, l in zip(rows, dl)])
     mh = max([mh] + [66 + 17 * (len(l) - 1) + 13 for l in ml])
     for i, r in enumerate(rows):
         left = i % 2 == 0; name, link = r['name'], r.get('link'); f = 't-' + name.replace('/', ''); alt = f"{name}: {r['text']}"
@@ -235,9 +235,12 @@ def uptime(w, h, x0, big, sx, sy, vert):
     for unit in ('years', 'months', 'days'):
         for _ in range(2): b += f'<use href="#d0" x="{x:.2f}" y="{y:.2f}"/>'; x += dw * .95
         b += text(unit, x + 5, y, big * .28, K, 'mono', 700)[0]; x += width(unit, big * .28, font='mono', w=700) + big * .42
+    # a status too long for one line drops to a smaller size and wraps
+    fits = width(STATUS, 24) <= w - sx - 20
+    status = text(STATUS, sx, sy + 38, 24, K)[0] if fits else para(wrap(STATUS, 18, w - sx - 20), sx, sy + 32, 18, 21, K)
     if vert: b += rect(sx - 24, 0, 2, h, W)
     else: b += rect(0, sy - 30, w, 2, W)
-    b += text('tail -f status.log', sx, sy, 13, K, 'mono', 700)[0] + text(STATUS, sx, sy + 38, fit(STATUS, 24, w - sx - 20), K)[0]
+    b += text('tail -f status.log', sx, sy, 13, K, 'mono', 700)[0] + status
     return h, b + sides(w, h)
 full('uptime', f'uptime. status: {STATUS}', None, uptime(848, 124, 24, 58, 548, 34, True), uptime(360, 190, 20, 44, 20, 128, False))
 
