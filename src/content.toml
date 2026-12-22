@@ -1,0 +1,252 @@
+# everything the readme says. edit this, then run src/build.py (setup is at the top of that file).
+# README.md and poster/ are generated, so changes made there get overwritten.
+#
+# tiles:  sit in pairs, so keep an even number per section. they grow to fit their text.
+#         link, status, stack and phone (shorter text for phones) are optional.
+#         dot = "amber" changes the status square from green.
+# order:  sections, and the items in them, appear in the order they're written here.
+
+status = "leetcoding my brain off"   # the "tail -f status.log" tile at the bottom
+secret = "<code>aHR0cHM6Ly9tb2R1bDAuZGV2L2ZsNGdfY2wwdWRmcjBuN18wZmYzci8=</code> oops, dropped a secret...."
+
+[banner]
+link = "https://modul0.dev"
+label = "whoami"
+name = ["zain", "rizwan"]
+headline = ["i like *breaking* things (ctfs) and", "building things that don't break."]   # two lines, *purple block*
+about = "cs @ kcl (y2) · kcl cybersoc treasurer"
+about_phone = "cs @ kcl (y2) · cybersoc treasurer"
+
+# ---------- the six under the banner ----------
+
+[[featured]]
+name = "s3ntry"
+link = "https://github.com/iamzainrizwan/s3ntry"
+status = "running on alexandria"
+text = "ci/cd + monitoring for alexandria. self-hosted runner, ci gate, rollback, go health daemon (goroutine per service) → slack/discord + status page"
+phone = "ci/cd + monitoring for alexandria"
+stack = "go · github actions · docker · systemd"
+
+[[featured]]
+name = "ledgr"
+link = "https://github.com/iamzainrizwan/ledgr"
+status = "live demo on fly.io"
+text = "double-entry personal finance. immutable entries, idempotent posts, hsbc pdf + revolut parsers that self-check, live demo w/ stats view"
+phone = "double-entry personal finance"
+stack = "python · fastapi · sqlalchemy · sqlite"
+
+[[featured]]
+name = "0xb100d"
+link = "https://github.com/iamzainrizwan/0xb100d"
+status = "wip"
+dot = "amber"
+text = "redis-compatible key-value server in c++. resp2, epoll, lru eviction, every number benchmarked against real redis"
+phone = "redis-compatible key-value server"
+stack = "c++ · resp2 · epoll"
+
+[[featured]]
+name = "m3m0"
+link = "https://github.com/iamzainrizwan/m3m0"
+status = "in daily use"
+text = "native remnote client. vim-style outliner with inline katex, graph, claude flashcards next to mine. reads a db snapshot, writes through a plugin"
+phone = "native remnote client in rust"
+stack = "rust · egui · sqlite · typescript"
+
+[[featured]]
+name = "h0urglass"
+link = "https://github.com/iamzainrizwan/h0urglass"
+status = "in daily use"
+text = "android screen time you have to earn"
+stack = "java · android"
+
+[[featured]]
+name = "1337"
+link = "https://github.com/iamzainrizwan/1337"
+status = "in daily use"
+text = "neetcode spaced-repetition tracker. coded with claude, used daily"
+phone = "neetcode spaced-repetition tracker"
+stack = "python · flask · react · sqlite"
+
+# ---------- cybersoc ----------
+
+[[section]]
+kind = "tiles"
+title = "cybersoc"
+note = "treasurer @ kcl cyber security society"
+note_phone = "treasurer"
+
+[[section.items]]
+name = "welcomectf-2026"
+link = "https://github.com/iamzainrizwan/welcomectf-2026"
+text = "beginner ctf infra: ctfd + dockerised challenges on azure. ran it for 27 players, 146 solves in an hour"
+phone = "beginner ctf infra. 27 players, 146 solves in an hour"
+
+[[section.items]]
+name = "patch-wednesday"
+link = "https://github.com/iamzainrizwan/patch-wednesday"
+text = "blue-team workshop. fix the planted web bugs; tests gate the patch. a github template so each player gets their own copy"
+phone = "blue-team workshop. fix the planted web bugs"
+
+[[section.items]]
+name = "kclcybersoc"
+link = "https://github.com/iamzainrizwan/kclcybersoc"
+text = "the society site + link-in-bio. static, github pages → kclcybersoc.org.uk"
+phone = "the society site + link-in-bio"
+
+[[section.items]]
+name = "cybersoc-ig"
+link = "https://github.com/iamzainrizwan/cybersoc-ig"
+text = "terminal-style instagram post + story generator for the soc"
+phone = "terminal-style instagram post + story generator"
+
+# ---------- wins ----------
+
+[[section]]
+kind = "wins"
+title = "wins"
+
+[[section.items]]
+when = "0925"
+result = "1st"
+what = "kcl informatics puzzled"
+
+[[section.items]]
+when = "1023"
+result = "finalist"
+what = "uber global hackathon (mena)"
+
+[[section.items]]
+when = "7326"
+result = "2x top 5"
+what = "kcl ctfs"
+
+[[section.items]]
+when = "0726"
+result = "50/~1000"
+what = "to attend google student ai hackathon"
+ticker = "google student ai hackathon"   # shorter, for the scrolling strip
+
+# ---------- stack ----------
+
+[[section]]
+kind = "table"
+title = "stack"
+footer = "# star the tools you love. costs nothing, means a lot to the maintainers"
+
+[[section.items]]
+name = "languages"
+text = "python, go, java, c++, c#, bash"
+
+[[section.items]]
+name = "backend"
+text = "fastapi, flask, sqlalchemy, sqlite"
+
+[[section.items]]
+name = "infra"
+text = "linux, docker, nginx, systemd, github actions (self-hosted runners), azure"
+
+[[section.items]]
+name = "security"
+text = "ctf tooling, wireshark, educated guessing, vpns & crypto (wip)"
+
+# ---------- machines ----------
+
+[[section]]
+kind = "tiles"
+title = "machines"
+
+[[section.items]]
+name = "alexandria"
+text = "homelab, named after the library - if you're going to hoard knowledge, commit to the bit. runs 1337, s3ntry + ~6 containers."
+phone = "homelab, named after the library. runs 1337, s3ntry + ~6 containers"
+
+[[section.items]]
+name = "valhalla"
+text = "blade 14 '23, dual-boot. speakers took a year to fix, then the aux broke. worth it."
+phone = "blade 14 '23, dual-boot. speakers took a year to fix, then the aux broke"
+
+# ---------- tinkering ----------
+
+[[section]]
+kind = "tiles"
+title = "tinkering"
+note = "built for my own machines, used daily"
+note_phone = "used daily"
+
+[[section.items]]
+name = "inkpad"
+link = "https://github.com/iamzainrizwan/inkpad"
+text = "mini onenote for tutoring. write on the ipad, it shows up live on the laptop. import slides and annotate them. stdlib python + sse"
+phone = "write on the ipad, it shows up live on the laptop"
+
+[[section.items]]
+name = "mosaic"
+link = "https://github.com/iamzainrizwan/mosaic"
+text = "tile live app windows onto one stage and screenshare just that. obs scenes minus obs. gtk + pipewire, gnome/wayland"
+phone = "tile live app windows, screenshare just that"
+
+[[section.items]]
+name = "cmatrix-saver"
+link = "https://github.com/iamzainrizwan/cmatrix-saver"
+text = "screensaver for gnome on wayland, which doesn't have one. cmatrix on every monitor, plus scenes that play themselves (snake, tetris)"
+phone = "screensaver for gnome on wayland, which doesn't have one"
+
+[[section.items]]
+name = "redline"
+link = "https://github.com/iamzainrizwan/redline"
+text = "tmux-style top bar for gnome. what's next today on the left (gnome calendar, or my planner), alerts only when they matter"
+phone = "tmux-style top bar for gnome"
+
+[[section.items]]
+name = "cr1ms0nfin"
+link = "https://github.com/iamzainrizwan/cr1ms0nfin"
+text = "oled black + red jellyfin theme. css, plus optional js for a hero banner"
+phone = "oled black + red jellyfin theme"
+
+[[section.items]]
+name = "modul0"
+link = "https://github.com/iamzainrizwan/modul0"
+text = "the site above. astro + react, amoled + purple"
+
+# ---------- archive ----------
+
+[[section]]
+kind = "list"
+title = "archive"
+note = "sorted by nostalgia"
+
+[[section.items]]
+name = "sherpa"
+link = "https://github.com/josephmeadowcroft/sherpa"
+text = "google student ai hackathon. gemini career dashboard for students"
+
+[[section.items]]
+name = "aam-ds-challenge"
+link = "https://github.com/iamzainrizwan/github-scraper-chatbot"
+text = "q1 github scraper + gemini chatbot, q2 hedge fund factor regression"
+
+[[section.items]]
+name = "re-curse"
+link = "https://github.com/iamzainrizwan/recurse"
+text = "daily interview prep emails via gemini. questions at 11, solutions at 23"
+
+[[section.items]]
+name = "LearningAlgorithmsUnity"
+link = "https://github.com/iamzainrizwan/LearningAlgorithmsUnity"
+text = "ppo, dqn, neat. took my NN (v) and expanded/rebuilt."
+
+[[section.items]]
+name = "neural-net-from-scratch"
+text = "numsharp only. character-building/torture"
+
+[[section.items]]
+name = "rf-glider"
+text = "it flew. not always where intended."
+
+[[section.items]]
+name = "predator-prey-sim"
+text = "java. the dinosaurs developed opinions."
+
+[[section.items]]
+name = "asthma"
+text = "more java (+ javafx). visualising pollution statistics on a map"
